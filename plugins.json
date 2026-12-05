@@ -1,0 +1,105 @@
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=adultembed.com&sz=%size%",
+        "fileHash": "sha256-9477088788ecf324f102a094a4a29fead5f418112553a604e5c018dca0ed9564",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Norsbit/cloudstream-legal-addons",
+        "fileSize": 25124,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "tarikguven"
+        ],
+        "tvTypes": [
+            "NSFW"
+        ],
+        "version": 1,
+        "internalName": "AdultEmbedProvider",
+        "description": "AdultEmbed: \u00fccretsiz ve anahtars\u0131z +18 video kayna\u011f\u0131",
+        "url": "https://raw.githubusercontent.com/Norsbit/cloudstream-legal-addons/builds/AdultEmbedProvider.cs3",
+        "name": "AdultEmbedProvider"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=archive.org&sz=%size%",
+        "fileHash": "sha256-a59063aae722172cfb07e01e018184f9875b7fa840381e1bf25c8e3053ba4157",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Norsbit/cloudstream-legal-addons",
+        "fileSize": 29801,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "tarikguven"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "ArchiveOrgProvider",
+        "description": "Archive.org: \u00fccretsiz ve yasal filmler, diziler, klasik TV ve animeler",
+        "url": "https://raw.githubusercontent.com/Norsbit/cloudstream-legal-addons/builds/ArchiveOrgProvider.cs3",
+        "name": "ArchiveOrgProvider"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=puhutv.com&sz=%size%",
+        "fileHash": "sha256-ecebba14e811c5cb8fb83daa9daf53b36f31e353f7f746bad954d50e925635f7",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Norsbit/cloudstream-legal-addons",
+        "fileSize": 28864,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "tarikguven"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "PuhuTVProvider",
+        "description": "puhutv \u2014 T\u00fcrk dizileri, filmleri ve puhutv orijinalleri; \u00fccretsiz yasal i\u00e7erik",
+        "url": "https://raw.githubusercontent.com/Norsbit/cloudstream-legal-addons/builds/PuhuTVProvider.cs3",
+        "name": "PuhuTVProvider"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=tabii.com&sz=%size%",
+        "fileHash": "sha256-1999402aa39169637d84ec414ee60d4403fa6d8432c8d4e571102d11f33f3ceb",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Norsbit/cloudstream-legal-addons",
+        "fileSize": 25218,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "tarikguven"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "TabiiProvider",
+        "description": "Tabii \u2014 TRT'nin resmi platformu: diziler, filmler, belgeseller ve \u00e7ocuk i\u00e7erikleri",
+        "url": "https://raw.githubusercontent.com/Norsbit/cloudstream-legal-addons/builds/TabiiProvider.cs3",
+        "name": "TabiiProvider"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=trtizle.com&sz=%size%",
+        "fileHash": "sha256-57219fb37b2c87aaadf3e071b8109135b38bff0f9b974a3a4eb1db10751ee9f3",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Norsbit/cloudstream-legal-addons",
+        "fileSize": 13332,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "tarikguven"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 1,
+        "internalName": "TurkishLiveTVProvider",
+        "description": "T\u00fcrkiye'nin en pop\u00fcler yerli kanallar\u0131: ulusal, haber, spor, \u00e7ocuk ve m\u00fczik \u2014 resmi canl\u0131 ak\u0131\u015flar",
+        "url": "https://raw.githubusercontent.com/Norsbit/cloudstream-legal-addons/builds/TurkishLiveTVProvider.cs3",
+        "name": "TurkishLiveTVProvider"
+    }
+]
