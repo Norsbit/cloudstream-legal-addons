@@ -1,0 +1,8 @@
+{
+    "name": "Yasal İçerik Eklentileri",
+    "description": "Archive.org ve AdultEmbed kaynaklı CloudStream eklentileri",
+    "manifestVersion": 1,
+    "pluginLists": [
+        "https://raw.githubusercontent.com/Norsbit/cloudstream-legal-addons/builds/plugins.json"
+    ]
+}
